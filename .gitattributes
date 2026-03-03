@@ -1,0 +1,3 @@
+# Override GitHub Linguist language detection
+# Mark HTML as vendored so it doesn't count toward repo language stats
+*.html linguist-vendored
